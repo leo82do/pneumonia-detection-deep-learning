@@ -1,0 +1,16 @@
+# Dataset and private files
+dataset/
+New Text Document.txt
+
+# Temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Duplicate model
+*.h5
+
+# Virtual environments
+venv/
+.venv/
+env/
